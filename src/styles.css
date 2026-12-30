@@ -160,3 +160,7 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .robot{right:28px;bottom:92px;z-index:79}
 #app{max-width:1180px;margin:auto}
 .hero,.card,.legal,.stack{margin-left:auto;margin-right:auto}
+.robot{animation:robotAlive 3.2s ease-in-out infinite;transform-origin:bottom center}
+@keyframes robotAlive{0%,100%{transform:translateY(18px) rotate(0)}25%{transform:translateY(-8px) rotate(-7deg)}50%{transform:translateY(-16px) rotate(6deg) scale(1.08)}75%{transform:translateY(-4px) rotate(-4deg)}}
+.robot span{animation:hiWave 1.6s ease-in-out infinite;display:inline-block}
+@keyframes hiWave{50%{transform:rotate(-8deg) scale(1.12)}}
