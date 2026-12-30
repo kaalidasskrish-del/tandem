@@ -195,3 +195,8 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .brandimg img{mix-blend-mode:normal;clip-path:inset(0 72% 0 0)}
 .tbox{display:inline-grid;place-items:center;width:58px;height:58px;background:#05070d;color:#ff8ac2;border-radius:16px;font-family:Orbitron,sans-serif;font-size:34px;font-weight:900}
 .tandemText{font-family:Orbitron,sans-serif;font-size:42px;letter-spacing:3px;color:#fff;text-shadow:2px 2px #ff8ac2,-2px -2px #00e5ff}
+.tbox{overflow:hidden;padding:0}
+.tbox img{width:100%;height:100%;object-fit:cover}
+.auth-lang{right:110px;top:210px}
+.hangDoll{top:190px;z-index:65}
+.robot{z-index:70}
