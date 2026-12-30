@@ -172,3 +172,9 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .brandimg{background:transparent}
 .brandimg img{mix-blend-mode:screen}
 .auth-lang{left:auto;right:96px;top:26px}
+.quick{font-size:19px;padding:30px 18px;background:linear-gradient(135deg,#ff8ac2,#8a5cff)}
+.quick:nth-child(2){background:linear-gradient(135deg,#00c2ff,#00e5a0)}
+.quick:nth-child(3){background:linear-gradient(135deg,#ffb347,#ff5e7a)}
+.quick:nth-child(4){background:linear-gradient(135deg,#7c4dff,#00bcd4)}
+.quick:nth-child(5){background:linear-gradient(135deg,#00bfa5,#2979ff)}
+.quick:nth-child(6){background:linear-gradient(135deg,#ff7043,#ab47bc)}
