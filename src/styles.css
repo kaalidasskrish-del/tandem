@@ -219,3 +219,4 @@ button{background:linear-gradient(135deg,#00e5ff,#ff8ac2);color:#071018}
 .tbox img{object-fit:cover;object-position:center}
 .tbox{width:92px;height:128px}
 .tbox img{object-fit:contain}
+.lang{font-size:20px;padding:14px 22px;top:60px}
