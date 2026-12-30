@@ -217,3 +217,5 @@ button{background:linear-gradient(135deg,#00e5ff,#ff8ac2);color:#071018}
 .expertBoard div{background:rgba(255,255,255,.16);padding:20px;border-radius:24px;font-weight:800}
 .tbox{height:96px}
 .tbox img{object-fit:cover;object-position:center}
+.tbox{width:92px;height:128px}
+.tbox img{object-fit:contain}
