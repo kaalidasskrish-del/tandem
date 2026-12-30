@@ -136,3 +136,5 @@ body::before{width:120vmax;height:120vmax;left:-30vmax;top:-45vmax;filter:none;o
 body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(30px);opacity:.65;background:radial-gradient(circle,#ffd6a5aa,transparent 45%),radial-gradient(circle at 70% 70%,#00e5ff77,transparent 40%);animation:liveImage 18s linear infinite reverse}
 @keyframes liveImage{from{transform:rotate(0deg) scale(1)}50%{transform:rotate(180deg) scale(1.12)}to{transform:rotate(360deg) scale(1)}}
 @media(min-width:1100px){.sidebar{background:rgba(255,255,255,.62);backdrop-filter:blur(18px)}}
+.logo{background:#fff;overflow:hidden;padding:2px}
+.logo img{width:100%;height:100%;object-fit:cover;border-radius:14px}
