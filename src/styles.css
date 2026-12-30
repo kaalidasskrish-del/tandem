@@ -230,3 +230,68 @@ button{background:linear-gradient(135deg,#00e5ff,#ff8ac2);color:#071018}
 body{background:linear-gradient(120deg,#071018,#123,#402,#00e5ff);background-size:300% 300%;animation:cinematic 18s ease infinite}
 @keyframes cinematic{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
 .hangDoll{animation:dollSwing 1.2s ease-in-out infinite alternate}
+
+/* ===== Final correctness layer (2026-12-31 audit) ===== */
+/* Logo: exact square T, full inner T, no crop; TANDEM text has no black box */
+.tbox{width:96px;height:96px;flex:0 0 96px;background:#05070d;border-radius:18px;overflow:hidden}
+.tbox img{width:100%;height:100%;object-fit:contain;background:#05070d;display:block}
+.tandemText{background:transparent!important;box-shadow:none}
+.brand{background:transparent!important}
+@media(max-width:560px){.tbox{width:72px;height:72px;flex-basis:72px}.tandemText{font-size:30px}}
+/* Language palette: bigger, immediately next to the paperwork title */
+.titleRow{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.titleRow h1{margin:16px 0 18px}
+.langBig{width:auto;min-width:170px;font-size:20px;font-weight:800;padding:16px 22px;border-radius:999px;position:static!important;top:auto!important;right:auto!important;cursor:pointer}
+.lang{position:static!important;top:auto!important}
+/* Doll: hinge behind search icon, long string, always kinetic swing, not clipped */
+.searchBtn{z-index:60}
+.hangDoll{position:fixed;top:49px;right:28px;width:42px;z-index:55;padding-top:92px;text-align:center;transform-origin:50% 0;animation:dollSwing 1.6s ease-in-out infinite alternate;pointer-events:auto;cursor:pointer}
+.hangDoll::before{content:"";position:absolute;left:50%;top:0;width:2px;height:92px;background:rgba(255,255,255,.85);transform:translateX(-50%)}
+.hangDoll .dollBody{display:block;font-size:42px;line-height:1;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.hangDoll:hover{animation-duration:.8s}
+@keyframes dollSwing{from{transform:rotate(-13deg)}to{transform:rotate(13deg)}}
+/* Robot: behind Nudge AI button, pops up, cute motion, hides behind it */
+#nudgeFab{z-index:82}
+.robot{position:fixed;right:30px;bottom:96px;z-index:81;width:76px;text-align:center;animation:robotAlive 1.8s ease-in-out infinite;transition:transform .85s cubic-bezier(.2,.9,.25,1.2),opacity .85s;pointer-events:none}
+.robot svg{width:64px;height:64px;display:block;margin:auto;filter:drop-shadow(0 12px 22px rgba(0,0,0,.45))}
+.robot span{background:#fff;color:#17203a;border-radius:999px;padding:5px 10px;font-size:13px;font-weight:900;display:inline-block;animation:hiWave 1.2s ease-in-out infinite}
+.robotHide{transform:translateY(86px) scale(.45)!important;opacity:0!important}
+@keyframes robotAlive{0%,100%{transform:translateY(10px) rotate(-3deg)}50%{transform:translateY(-14px) rotate(4deg) scale(1.06)}}
+/* Template boxes: meaningful SVG symbols, original glass colours */
+.quick::before{content:none!important}
+.quickWrap{position:relative}
+.quickWrap .quick-card{width:100%;height:100%}
+.tplIcon{display:grid;place-items:center;margin-bottom:8px;color:#8affd1}
+.tplIcon svg{width:38px;height:38px}
+.templates .tplIcon{display:inline-grid;margin:0 6px 0 0;vertical-align:middle}
+.templates .tplIcon svg{width:20px;height:20px}
+.renameBtn{position:absolute;top:6px;right:6px;margin:0;padding:5px 9px;font-size:13px;background:rgba(255,255,255,.2);color:#fff;box-shadow:none;z-index:2}
+/* Expert board wired */
+.expertBoard{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0;position:relative;z-index:2}
+.expertBoard button{margin:0;text-align:left;padding:20px;border-radius:24px;background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(255,255,255,.08));color:#fff;border:1px solid rgba(255,255,255,.35);box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.expertBoard b{display:block;font-size:16px;margin-bottom:6px}
+.expertBoard span{color:rgba(255,247,237,.82);font-size:13px;font-weight:600}
+@media(max-width:900px){.expertBoard{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:430px){.expertBoard{grid-template-columns:1fr}}
+/* Search: opaque overlay/card + empty message */
+.searchOverlay{background:rgba(3,8,20,.96)!important;z-index:90}
+.searchCard{background:#101a33!important;border:1px solid rgba(255,255,255,.35)}
+.searchEmpty{color:#fff;font-weight:700;padding:14px 4px}
+/* Legal modal centred */
+.legalOverlay{position:fixed;inset:0;z-index:100;background:rgba(3,8,20,.82);backdrop-filter:blur(10px);display:grid;place-items:center;padding:20px;animation:bubbleIn .4s cubic-bezier(.2,.9,.25,1.35) both}
+.legalModalCard{width:min(560px,100%);background:#101a33;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:28px;padding:28px;box-shadow:0 34px 90px rgba(0,0,0,.55)}
+.legalModalCard p{color:rgba(255,247,237,.88)}
+/* Dashboard sidebar: closable on every screen size, translucent */
+.sidebar{display:flex!important;flex-direction:column;gap:8px;position:fixed;left:24px;top:24px;bottom:24px;width:min(260px,84vw);padding:24px;border-radius:30px;background:rgba(255,255,255,.68);backdrop-filter:blur(18px);color:#17203a;box-shadow:0 30px 80px rgba(0,0,0,.4);z-index:85;overflow:auto;transform:translateX(-125%);transition:transform .5s cubic-bezier(.2,.9,.25,1.2)}
+.sidebar.open{transform:none}
+.sidebar h3{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#5b6478;margin:16px 0 4px}
+.sidebar button{background:rgba(255,255,255,.55);color:#2b3350;text-align:left;box-shadow:none;border-radius:14px;margin:2px 0}
+.sidebar button:hover{background:#eef0ff;color:#4f46e5;transform:translateX(4px)}
+.dashBtn{z-index:84}
+/* Bubble transitions + cinematic moving background kept */
+.card,.quick-card,.expertBoard button,button{transition:all .45s cubic-bezier(.34,1.56,.64,1)}
+.card:hover,.quick-card:hover,.expertBoard button:hover{transform:translateY(-5px) scale(1.03)}
+body{background:linear-gradient(120deg,#071018,#14213d,#2b1055,#073b4c,#3a0ca3,#071018);background-size:320% 320%;animation:cinematic 18s ease infinite}
+@media(prefers-reduced-motion:reduce){.hangDoll,.robot{animation:none!important}}
+
+.templates button svg{width:20px;height:20px;vertical-align:-4px;margin-right:6px}
