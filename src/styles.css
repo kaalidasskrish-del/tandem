@@ -70,3 +70,5 @@ button:active,.quick:active{transform:scale(.96)}
 .legal{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin:34px 0 110px;color:#d9f7ff;font-size:13px;position:relative;z-index:1}
 .legal button{padding:8px 14px;font-size:13px}
 .legal-card{animation:rise .45s both}
+.goog-te-banner-frame,.skiptranslate{display:none!important}
+body{top:0!important}
