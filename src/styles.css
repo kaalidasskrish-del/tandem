@@ -164,3 +164,6 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 @keyframes robotAlive{0%,100%{transform:translateY(18px) rotate(0)}25%{transform:translateY(-8px) rotate(-7deg)}50%{transform:translateY(-16px) rotate(6deg) scale(1.08)}75%{transform:translateY(-4px) rotate(-4deg)}}
 .robot span{animation:hiWave 1.6s ease-in-out infinite;display:inline-block}
 @keyframes hiWave{50%{transform:rotate(-8deg) scale(1.12)}}
+.hangDoll{position:fixed;right:34px;top:92px;z-index:75;font-size:42px;transform-origin:top center;animation:hangSwing 2.8s ease-in-out infinite}
+.hangDoll::before{content:"";position:absolute;left:50%;top:-54px;width:2px;height:54px;background:#ffffffaa}
+@keyframes hangSwing{0%,100%{transform:rotate(10deg)}50%{transform:rotate(-10deg)}}
