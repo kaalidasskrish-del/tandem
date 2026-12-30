@@ -130,3 +130,8 @@ h1,h2,.brand b,button{font-family:"Space Grotesk",Sora,sans-serif}
 button{border-radius:999px}
 .nav button.active{animation:bubblePop .45s cubic-bezier(.2,.9,.25,1.6)}
 @keyframes bubblePop{50%{transform:scale(1.14)}}
+
+/* Live animated image background */
+body::before{width:120vmax;height:120vmax;left:-30vmax;top:-45vmax;filter:none;opacity:.8;background:radial-gradient(circle at 30% 30%,#00e5ff88,transparent 35%),radial-gradient(circle at 70% 20%,#ff8ac288,transparent 32%),radial-gradient(circle at 55% 75%,#8affd188,transparent 36%),conic-gradient(from 0deg,#14213d,#2b1055,#073b4c,#3a0ca3,#14213d);animation:liveImage 24s linear infinite}
+body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(30px);opacity:.65;background:radial-gradient(circle,#ffd6a5aa,transparent 45%),radial-gradient(circle at 70% 70%,#00e5ff77,transparent 40%);animation:liveImage 18s linear infinite reverse}
+@keyframes liveImage{from{transform:rotate(0deg) scale(1)}50%{transform:rotate(180deg) scale(1.12)}to{transform:rotate(360deg) scale(1)}}
