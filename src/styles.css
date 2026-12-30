@@ -223,3 +223,5 @@ button{background:linear-gradient(135deg,#00e5ff,#ff8ac2);color:#071018}
 .hangDoll{transform-origin:top center;transition:transform .3s}
 .hangDoll:hover{animation:dollSwing 1s ease-in-out infinite alternate}
 @keyframes dollSwing{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+.tbox{width:96px;height:96px}
+.tbox img{object-fit:cover}
