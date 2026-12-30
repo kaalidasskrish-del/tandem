@@ -207,3 +207,4 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .tbox{width:110px;height:110px}
 .tbox img{object-fit:contain}
 .tbox{width:92px;height:128px}
+.auth-lang{position:static;margin:10px 0 18px}
