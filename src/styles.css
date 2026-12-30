@@ -178,3 +178,6 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .quick:nth-child(4){background:linear-gradient(135deg,#7c4dff,#00bcd4)}
 .quick:nth-child(5){background:linear-gradient(135deg,#00bfa5,#2979ff)}
 .quick:nth-child(6){background:linear-gradient(135deg,#ff7043,#ab47bc)}
+.hangDoll{top:118px;right:38px}
+.robot{right:24px;bottom:96px;animation:robotAlive 2.6s ease-in-out infinite}
+.robotOnce{transform:translateY(88px) scale(.45)!important;opacity:0}
