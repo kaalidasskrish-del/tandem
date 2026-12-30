@@ -181,3 +181,15 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .hangDoll{top:118px;right:38px}
 .robot{right:24px;bottom:96px;animation:robotAlive 2.6s ease-in-out infinite}
 .robotOnce{transform:translateY(88px) scale(.45)!important;opacity:0}
+.quick{background:linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,.08))!important}
+.quick::before{display:block;font-size:34px;margin-bottom:8px}
+.quick:nth-child(1)::before{content:"⚖"}
+.quick:nth-child(2)::before{content:"✎"}
+.quick:nth-child(3)::before{content:"↩"}
+.quick:nth-child(4)::before{content:"§"}
+.quick:nth-child(5)::before{content:"🏛"}
+.quick:nth-child(6)::before{content:"⌂"}
+.hangDoll{top:150px}
+.hangDoll::before{height:96px;top:-96px}
+.robotOnce{transform:translateY(96px) scale(.4)!important;opacity:0}
+.brandimg img{mix-blend-mode:normal;clip-path:inset(0 72% 0 0)}
