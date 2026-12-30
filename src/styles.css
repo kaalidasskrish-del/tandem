@@ -148,3 +148,11 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .top{background:transparent!important;color:#fff;box-shadow:none}
 .brandimg img{height:64px;width:auto;border-radius:14px;display:block}
 .auth-brand .brandimg img{height:86px}
+
+/* Closable dashboard robot welcome polish */
+.dashBtn{position:fixed;left:22px;top:86px;z-index:70;background:linear-gradient(135deg,#00e5ff,#ff8ac2);color:#071018}
+.closeDash{align-self:flex-end;background:#ffe4f1;color:#17203a}
+.robot{position:fixed;right:104px;bottom:34px;z-index:80;font-size:34px;animation:robotPop 2.4s ease-in-out infinite}
+.robot span{background:#fff;color:#17203a;border-radius:999px;padding:4px 9px;font-size:13px;font-weight:800;margin-left:4px}
+@keyframes robotPop{50%{transform:translateY(-12px) rotate(-5deg)}}
+@media(min-width:1100px){.sidebar{transform:translateX(-120%);transition:.45s cubic-bezier(.2,.9,.25,1.2)}.sidebar.open{transform:none}#app{padding-left:24px}}
