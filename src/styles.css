@@ -229,3 +229,4 @@ button{background:linear-gradient(135deg,#00e5ff,#ff8ac2);color:#071018}
 .card:hover,.quick:hover,button:hover{transform:scale(1.04)}
 body{background:linear-gradient(120deg,#071018,#123,#402,#00e5ff);background-size:300% 300%;animation:cinematic 18s ease infinite}
 @keyframes cinematic{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.hangDoll{animation:dollSwing 1.2s ease-in-out infinite alternate}
