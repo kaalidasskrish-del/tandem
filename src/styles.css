@@ -208,3 +208,7 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .tbox img{object-fit:contain}
 .tbox{width:92px;height:128px}
 .auth-lang{position:static;margin:10px 0 18px}
+.heroBadges{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.heroBadges span{background:rgba(255,255,255,.18);padding:12px 18px;border-radius:999px;font-weight:800;backdrop-filter:blur(10px)}
+.card,.stat,.quick,.formitem{background:linear-gradient(135deg,rgba(0,229,255,.28),rgba(255,138,194,.22));border-color:rgba(255,255,255,.45)}
+button{background:linear-gradient(135deg,#00e5ff,#ff8ac2);color:#071018}
