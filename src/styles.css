@@ -295,3 +295,5 @@ body{background:linear-gradient(120deg,#071018,#14213d,#2b1055,#073b4c,#3a0ca3,#
 @media(prefers-reduced-motion:reduce){.hangDoll,.robot{animation:none!important}}
 
 .templates button svg{width:20px;height:20px;vertical-align:-4px;margin-right:6px}
+.searchBtn{right:34px!important}
+.hangDoll{right:40px!important}
