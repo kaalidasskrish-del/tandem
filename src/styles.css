@@ -122,3 +122,11 @@ h1,h2,.brand b,button{font-family:"Space Grotesk",Sora,sans-serif}
 .sidebar button:hover{background:#eef0ff;color:#4f46e5;transform:translateX(4px)}
 .top{background:rgba(255,255,255,.92);color:#17203a;border-radius:24px;padding:14px 18px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
 }
+
+/* Multi colour bubble navigation */
+.sidebar button:nth-child(2){background:#e0f7ff}.sidebar button:nth-child(3){background:#ffe4f1}.sidebar button:nth-child(4){background:#fff3c4}.sidebar button:nth-child(5){background:#dcffe8}
+.card,.stat,.quick{animation:bubbleIn .65s cubic-bezier(.2,.9,.25,1.35) both}
+@keyframes bubbleIn{from{opacity:0;transform:translateY(28px) scale(.92);border-radius:50px}to{opacity:1;transform:none}}
+button{border-radius:999px}
+.nav button.active{animation:bubblePop .45s cubic-bezier(.2,.9,.25,1.6)}
+@keyframes bubblePop{50%{transform:scale(1.14)}}
