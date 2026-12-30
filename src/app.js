@@ -44,7 +44,7 @@ function shell(title,body){
  <section class="quick">${Object.entries(TEMPLATES).slice(0,6).map(([x,v])=>`<button class="quick-card" onclick="quickAdd('${x}')"><span>${v.icon}</span>${x}</button>`).join('')}</section>
  <main class="page">${body}</main>
  <nav>${[['forms',t('forms')],['add',t('add')],['saved',t('details')],['account',t('account')]].map(([v,n])=>`<button class="${view===v?'active':''}" onclick="go('${v}')">${n}</button>`).join('')}</nav>
- <button id="nudgeFab" onclick="toggleNudge()">💬 Nudge</button><div class="robot">🤖<span>Hi!</span></div>
+ <button id="nudgeFab" onclick="toggleNudge()">💬 Nudge</button><div class="robot">🤖<span>Hi! Welcome!</span></div>
  <aside id="nudgePanel"><div class="nudge-head"><b>Nudge</b><span class="small">drafts only · you approve</span><button class="ghost" onclick="toggleNudge()">×</button></div><div id="chat"><p>👋 Hi, I'm Nudge. Tell me what to draft — type or tap 🎤 and speak. I will ask only for missing details, one at a time, and never submit anything.</p></div><div class="nudge-row"><button class="ghost" onclick="voiceTo('msg')" title="Voice input">🎤</button><input id="msg" placeholder="Draft a leave application..." onkeydown="if(event.key==='Enter')nudge()"><button onclick="nudge()">Send</button></div></aside>`;
 }
 window.setLang=v=>{lang=v;localStorage.setItem('tandem:lang',v);go(view);translatePage(v)};
