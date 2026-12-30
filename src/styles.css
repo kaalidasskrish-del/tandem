@@ -111,3 +111,14 @@ h1,h2,.brand b,button{font-family:"Space Grotesk",Sora,sans-serif}
 .paper{opacity:.92}
 .p1{left:3%;top:24%}.p2{right:3%;top:24%}.p3{left:3%;bottom:20%}.p4{right:3%;bottom:20%}.p5{display:none}.p6{display:none}
 @media(max-width:900px){.p3,.p4{display:none}.p1{left:2%;top:18%}.p2{right:2%;top:18%}}
+
+/* Dashboard webframe */
+.sidebar{display:none}
+@media(min-width:1100px){
+#app{max-width:1280px;padding-left:270px}
+.sidebar{display:flex;flex-direction:column;gap:8px;position:fixed;left:24px;top:24px;bottom:24px;width:230px;padding:24px;border-radius:30px;background:rgba(255,255,255,.94);color:#17203a;box-shadow:0 30px 80px rgba(0,0,0,.35);z-index:40;overflow:auto}
+.sidebar h3{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7a8199;margin:16px 0 4px}
+.sidebar button{background:transparent;color:#2b3350;text-align:left;box-shadow:none;border-radius:14px}
+.sidebar button:hover{background:#eef0ff;color:#4f46e5;transform:translateX(4px)}
+.top{background:rgba(255,255,255,.92);color:#17203a;border-radius:24px;padding:14px 18px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+}
