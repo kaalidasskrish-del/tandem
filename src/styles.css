@@ -33,3 +33,27 @@ label{display:block;margin-top:10px;color:var(--muted);font-weight:700;font-size
 .upload-img{max-width:100%;border-radius:18px;border:1px solid var(--line);margin:10px 0}.upload-pdf{width:100%;height:340px;border:1px solid var(--line);border-radius:18px;margin:10px 0;background:#fff}
 .mini{padding:6px 10px;font-size:12px;margin:0 0 0 6px}h2,h3{letter-spacing:-.02em}#chat pre{font-size:13px}
 @media print{.hero,.quick{display:none!important}}
+
+/* Pro level polish */
+body{overflow-x:hidden}
+body::before,body::after{content:"";position:fixed;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none;z-index:0;animation:floatOrb 14s ease-in-out infinite alternate}
+body::before{width:420px;height:420px;left:-140px;top:12%;background:radial-gradient(circle,#00e5ff,#7c4dff)}
+body::after{width:460px;height:460px;right:-160px;bottom:6%;background:radial-gradient(circle,#ff8ac2,#ffb199);animation-delay:-6s}
+@keyframes floatOrb{from{transform:translateY(-24px) scale(1)}to{transform:translateY(34px) scale(1.08)}}
+#app{position:relative;z-index:1;max-width:1120px}
+.logo{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;font-weight:900;color:#071018;background:conic-gradient(from 210deg,#00e5ff,#8affd1,#ffd6a5,#ff8ac2,#00e5ff);box-shadow:0 12px 34px rgba(0,229,255,.35),inset 0 2px 6px #fff9;animation:logoGlow 3.5s ease-in-out infinite}
+@keyframes logoGlow{50%{transform:translateY(-3px) rotate(-2deg);box-shadow:0 18px 44px rgba(255,138,194,.45),inset 0 2px 6px #fff9}}
+.brand b{font-size:24px;letter-spacing:.2px}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-1.5px}
+.card,.stat,.quick,.formitem{transition:transform .35s cubic-bezier(.2,.9,.25,1.2),box-shadow .35s,border-color .35s;animation:rise .6s both}
+.card:hover,.stat:hover,.quick:hover,.formitem:hover{transform:translateY(-6px) scale(1.015);box-shadow:0 24px 60px rgba(0,0,0,.35),0 0 0 1px #ffffff2a}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+button,.quick,.nav button,details summary{transition:transform .25s cubic-bezier(.2,.9,.25,1.4),box-shadow .25s,filter .25s}
+button:hover,.nav button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+button:active,.quick:active{transform:scale(.96)}
+.nav{backdrop-filter:blur(18px);box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.nav button.active{box-shadow:0 10px 28px rgba(0,229,255,.35)}
+#nudgeBtn{animation:pulseNudge 2.6s ease-in-out infinite}
+@keyframes pulseNudge{50%{transform:translateY(-4px) scale(1.04);box-shadow:0 18px 44px rgba(255,138,194,.5)}}
+@media(min-width:900px){.stats,.quickgrid{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
