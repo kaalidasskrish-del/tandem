@@ -141,3 +141,4 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .logo{background:transparent;box-shadow:none;padding:0}
 .logo img{object-fit:contain;border-radius:0}
 .brand b{font-family:Orbitron,"Space Grotesk",sans-serif;letter-spacing:2px;text-transform:uppercase}
+.scene{display:none!important}
