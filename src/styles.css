@@ -171,3 +171,4 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .robotOnce{transform:translateY(74px) scale(.55)!important;opacity:.25}
 .brandimg{background:transparent}
 .brandimg img{mix-blend-mode:screen}
+.auth-lang{left:auto;right:96px;top:26px}
