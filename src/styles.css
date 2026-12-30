@@ -72,3 +72,8 @@ button:active,.quick:active{transform:scale(.96)}
 .legal-card{animation:rise .45s both}
 .goog-te-banner-frame,.skiptranslate{display:none!important}
 body{top:0!important}
+.stack{position:relative;z-index:1;text-align:center;margin:40px auto 0;max-width:900px}
+.stack h2{font-size:15px;letter-spacing:3px;text-transform:uppercase;color:#bffcff}
+.stack div{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.stack span{padding:10px 16px;border-radius:999px;background:linear-gradient(135deg,#ffffff24,#ffffff0d);border:1px solid #ffffff36;font-weight:800;transition:transform .3s}
+.stack span:hover{transform:translateY(-4px) scale(1.05)}
