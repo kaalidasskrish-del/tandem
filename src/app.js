@@ -193,3 +193,5 @@ window.filterSearch=q=>{document.querySelectorAll('#searchResults button').forEa
 window.searchGo=t=>{document.querySelector('#searchBox').innerHTML='';if(t.startsWith('legal:')){legal(t.split(':')[1]);return}if(t==='stack'){document.querySelector('.stack')?.scrollIntoView({behavior:'smooth'});return}if(t==='nudge'){toggleNudge();return}if(user)go(t)};
 
 window.renameTemplate=(el)=>{let n=prompt('Rename this box',el.innerText);if(n)el.innerText=n};
+
+setInterval(()=>{let r=document.querySelector('.robot');if(r&&!r.dataset.t){r.dataset.t=Date.now()}if(r&&Date.now()-r.dataset.t>6000)r.style.display='none'},1000);
