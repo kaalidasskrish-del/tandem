@@ -146,3 +146,5 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .agree input{width:22px;height:22px}
 .legal{margin-bottom:40px;background:rgba(0,0,0,.28);padding:16px;border-radius:22px}
 .top{background:transparent!important;color:#fff;box-shadow:none}
+.brandimg img{height:64px;width:auto;border-radius:14px;display:block}
+.auth-brand .brandimg img{height:86px}
