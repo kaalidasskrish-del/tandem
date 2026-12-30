@@ -104,3 +104,10 @@ h1,h2,.brand b,button{font-family:"Space Grotesk",Sora,sans-serif}
 .searchOverlay{background:rgba(3,8,20,.94)}
 .auth-lang{position:fixed;left:22px;top:22px;z-index:60;width:auto}
 @media(max-width:900px){.paper{opacity:.55;font-size:22px;padding:8px 10px}.p1{left:2%;top:16%}.p2{right:2%;top:14%}.p4{right:2%;bottom:12%}}
+
+/* Refined logo palette shapes organized floating */
+.logo svg{width:34px;height:34px}
+.card,.stat,.quick,.formitem{border-radius:28px;border:1px solid rgba(255,255,255,.28);background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.07))}
+.paper{opacity:.92}
+.p1{left:3%;top:24%}.p2{right:3%;top:24%}.p3{left:3%;bottom:20%}.p4{right:3%;bottom:20%}.p5{display:none}.p6{display:none}
+@media(max-width:900px){.p3,.p4{display:none}.p1{left:2%;top:18%}.p2{right:2%;top:18%}}
