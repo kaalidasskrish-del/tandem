@@ -203,3 +203,4 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .tbox{width:86px;height:86px}
 .tbox img{object-fit:contain;background:#05070d}
 .robotOnce{display:none!important}
+.auth-lang{top:250px;right:110px;z-index:90}
