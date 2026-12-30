@@ -225,3 +225,7 @@ button{background:linear-gradient(135deg,#00e5ff,#ff8ac2);color:#071018}
 @keyframes dollSwing{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
 .tbox{width:96px;height:96px}
 .tbox img{object-fit:cover}
+.card,.stat,.quick,.formitem,button{transition:all .45s cubic-bezier(.34,1.56,.64,1)}
+.card:hover,.quick:hover,button:hover{transform:scale(1.04)}
+body{background:linear-gradient(120deg,#071018,#123,#402,#00e5ff);background-size:300% 300%;animation:cinematic 18s ease infinite}
+@keyframes cinematic{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
