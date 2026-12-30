@@ -157,3 +157,6 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 @keyframes robotPop{50%{transform:translateY(-12px) rotate(-5deg)}}
 @media(min-width:1100px){.sidebar{transform:translateX(-120%);transition:.45s cubic-bezier(.2,.9,.25,1.2)}.sidebar.open{transform:none}#app{padding-left:24px}}
 .brandimg img{border-radius:0;background:transparent}
+.robot{right:28px;bottom:92px;z-index:79}
+#app{max-width:1180px;margin:auto}
+.hero,.card,.legal,.stack{margin-left:auto;margin-right:auto}
