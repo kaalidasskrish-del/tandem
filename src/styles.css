@@ -200,3 +200,5 @@ body::after{width:90vmax;height:90vmax;right:-35vmax;bottom:-45vmax;filter:blur(
 .auth-lang{right:110px;top:210px}
 .hangDoll{top:190px;z-index:65}
 .robot{z-index:70}
+.tbox{width:86px;height:86px}
+.tbox img{object-fit:contain;background:#05070d}
