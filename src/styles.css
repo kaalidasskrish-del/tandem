@@ -220,3 +220,6 @@ button{background:linear-gradient(135deg,#00e5ff,#ff8ac2);color:#071018}
 .tbox{width:92px;height:128px}
 .tbox img{object-fit:contain}
 .lang{font-size:20px;padding:14px 22px;top:60px}
+.hangDoll{transform-origin:top center;transition:transform .3s}
+.hangDoll:hover{animation:dollSwing 1s ease-in-out infinite alternate}
+@keyframes dollSwing{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
