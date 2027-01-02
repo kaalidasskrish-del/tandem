@@ -297,3 +297,41 @@ body{background:linear-gradient(120deg,#071018,#14213d,#2b1055,#073b4c,#3a0ca3,#
 .templates button svg{width:20px;height:20px;vertical-align:-4px;margin-right:6px}
 .searchBtn{right:34px!important}
 .hangDoll{right:40px!important}
+
+/* ===== Cinematic motion layer: intro->login, login->dashboard (transform/opacity only) ===== */
+/* Login page elements cascade in after intro curtains open */
+.auth-hero .auth-brand{animation:authIn .8s .05s cubic-bezier(.2,.9,.25,1.15) both}
+.auth-hero .titleRow{animation:authIn .8s .2s cubic-bezier(.2,.9,.25,1.15) both}
+.auth-hero>p{animation:authIn .8s .35s cubic-bezier(.2,.9,.25,1.15) both}
+.auth-hero .stats div{animation:authIn .7s cubic-bezier(.34,1.56,.64,1) both}
+.auth-hero .stats div:nth-child(1){animation-delay:.45s}.auth-hero .stats div:nth-child(2){animation-delay:.55s}.auth-hero .stats div:nth-child(3){animation-delay:.65s}
+html:not(.intro-out) .auth-hero .auth-brand,html:not(.intro-out) .auth-hero .titleRow,html:not(.intro-out) .auth-hero>p,html:not(.intro-out) .auth-hero .stats div{animation-play-state:paused}
+@keyframes authIn{from{opacity:0;transform:translateY(36px) scale(.96)}to{opacity:1;transform:none}}
+/* Dashboard entry wipe (distinct from intro: diagonal light sweep + welcome) */
+#dashWipe{position:fixed;inset:0;z-index:998;display:grid;place-items:center;overflow:hidden;background:linear-gradient(125deg,#071018,#2b1055 55%,#073b4c);clip-path:circle(0% at 50% 50%);animation:wipeIn .55s cubic-bezier(.76,0,.24,1) both}
+#dashWipe.out{clip-path:circle(0% at 50% 50%);transition:clip-path .6s cubic-bezier(.76,0,.24,1)}
+#dashWipe .wipeGlow{position:absolute;width:80vmin;height:80vmin;border-radius:50%;background:radial-gradient(circle,rgba(138,255,209,.45),rgba(0,229,255,.2) 45%,transparent 70%);filter:blur(28px);animation:wipeGlow 1.2s ease both}
+#dashWipe .wipeStage{position:relative;text-align:center;color:#fff;display:grid;justify-items:center;gap:8px;animation:wipeStage .8s cubic-bezier(.34,1.56,.64,1) both}
+#dashWipe .wipeStage b{font-size:clamp(26px,6vw,40px);letter-spacing:.04em}
+#dashWipe .wipeStage small{letter-spacing:.3em;text-transform:uppercase;color:#d9f7ff;font-size:11px}
+@keyframes wipeIn{to{clip-path:circle(120% at 50% 50%)}}
+@keyframes wipeGlow{from{opacity:0;transform:scale(.5) rotate(0)}to{opacity:1;transform:scale(1.15) rotate(40deg)}}
+@keyframes wipeStage{from{opacity:0;transform:translateY(44px) scale(.88)}to{opacity:1;transform:none}}
+/* Dashboard content stagger after wipe */
+.dash-enter .top{animation:dashIn .7s .05s cubic-bezier(.2,.9,.25,1.15) both}
+.dash-enter .hero{animation:dashIn .7s .15s cubic-bezier(.2,.9,.25,1.15) both}
+.dash-enter .expertBoard button{animation:dashIn .65s cubic-bezier(.34,1.56,.64,1) both}
+.dash-enter .expertBoard button:nth-child(1){animation-delay:.3s}.dash-enter .expertBoard button:nth-child(2){animation-delay:.4s}.dash-enter .expertBoard button:nth-child(3){animation-delay:.5s}.dash-enter .expertBoard button:nth-child(4){animation-delay:.6s}
+.dash-enter .quickWrap{animation:dashIn .65s cubic-bezier(.34,1.56,.64,1) both}
+.dash-enter .quickWrap:nth-child(1){animation-delay:.45s}.dash-enter .quickWrap:nth-child(2){animation-delay:.53s}.dash-enter .quickWrap:nth-child(3){animation-delay:.61s}.dash-enter .quickWrap:nth-child(4){animation-delay:.69s}.dash-enter .quickWrap:nth-child(5){animation-delay:.77s}.dash-enter .quickWrap:nth-child(6){animation-delay:.85s}
+.dash-enter .page{animation:dashIn .7s .7s cubic-bezier(.2,.9,.25,1.15) both}
+.dash-enter nav{animation:navPop .7s .9s cubic-bezier(.34,1.8,.64,1) both}
+@keyframes dashIn{from{opacity:0;transform:translateY(42px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes navPop{from{opacity:0;transform:translateY(60px) scale(.9)}to{opacity:1;transform:none}}
+/* Normal page-to-page motion */
+.page{animation:pageIn .45s cubic-bezier(.2,.9,.25,1.1) both}
+@keyframes pageIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+/* Voice listening state */
+button.listening{background:linear-gradient(90deg,#ff5e7a,#ff8ac2)!important;color:#fff!important;animation:micPulse 1s ease-in-out infinite}
+@keyframes micPulse{50%{transform:scale(1.12);box-shadow:0 0 0 10px rgba(255,94,122,.25)}}
+@media(prefers-reduced-motion:reduce){.auth-hero .auth-brand,.auth-hero .titleRow,.auth-hero>p,.auth-hero .stats div,.dash-enter .top,.dash-enter .hero,.dash-enter .expertBoard button,.dash-enter .quickWrap,.dash-enter .page,.dash-enter nav,.page,button.listening{animation:none!important}#dashWipe{display:none!important}}
