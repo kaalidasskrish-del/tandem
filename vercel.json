@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/icons/icon-192.png",
+      "destination": "/api/icon?size=192"
+    },
+    {
+      "source": "/icons/icon-512.png",
+      "destination": "/api/icon?size=512"
+    },
+    {
+      "source": "/icons/icon-maskable-512.png",
+      "destination": "/api/icon?size=maskable"
+    },
+    {
+      "source": "/icons/icon-180.png",
+      "destination": "/api/icon?size=180"
+    }
+  ]
+}

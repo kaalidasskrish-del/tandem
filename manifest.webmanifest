@@ -1,0 +1,37 @@
+{
+  "name": "Tandem \u2014 Paperwork, one tap",
+  "short_name": "Tandem",
+  "id": "/",
+  "description": "Draft everyday paperwork \u2014 complaints, leave applications, refund requests, RTI and letters \u2014 in 6 languages, with checklists and one-tap human approval. Nothing sends without you.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120826",
+  "theme_color": "#120826",
+  "lang": "en",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
